@@ -16,9 +16,9 @@ paste or queue them to paste one after another.
 
 | | Download | Then |
 |---|---|---|
-| **Mac** (macOS 13+) | [**ClipStack-macOS.dmg**](https://github.com/Punnawit9285/ClipStack/releases/latest/download/ClipStack-macOS.dmg) | Open it and double-click ClipStack. It moves itself to Applications, starts at login and lives in the menu bar. Press **⌘⇧V**. |
-| **Windows** 10 and 11 | [**ClipStack.exe**](https://github.com/Punnawit9285/ClipStack/releases/latest/download/ClipStack.exe) | Double-click it. It installs itself (no admin rights needed), starts with Windows and tells you when it's ready. Press **Ctrl+Shift+V**. |
-| **iPhone / iPad** | [**ClipStack.shortcut**](https://github.com/Punnawit9285/ClipStack/releases/latest/download/ClipStack.shortcut) | Tap it on the iPhone or iPad, open the download and tap **Add Shortcut**. That's the whole install. See [iPhone & iPad](#iphone--ipad). |
+| **Mac** (macOS 13+) | [**ClipStack-macOS.dmg**](https://github.com/KAOPUNnawit/ClipStack/releases/latest/download/ClipStack-macOS.dmg) | Open it and double-click ClipStack. It moves itself to Applications, starts at login and lives in the menu bar. Press **⌘⇧V**. |
+| **Windows** 10 and 11 | [**ClipStack.exe**](https://github.com/KAOPUNnawit/ClipStack/releases/latest/download/ClipStack.exe) | Double-click it. It installs itself (no admin rights needed), starts with Windows and tells you when it's ready. Press **Ctrl+Shift+V**. |
+| **iPhone / iPad** | [**ClipStack.shortcut**](https://github.com/KAOPUNnawit/ClipStack/releases/latest/download/ClipStack.shortcut) | Tap it on the iPhone or iPad, open the download and tap **Add Shortcut**. That's the whole install. See [iPhone & iPad](#iphone--ipad). |
 
 The first time, macOS and Windows each ask once whether to open an app from the
 internet, because these downloads aren't signed with a paid developer
@@ -30,7 +30,7 @@ PowerShell fetches it rather than your browser, neither the browser nor
 SmartScreen has anything to ask.
 
 ```
-powershell -c "irm https://raw.githubusercontent.com/Punnawit9285/ClipStack/main/windows/install.ps1 | iex"
+powershell -c "irm https://raw.githubusercontent.com/KAOPUNnawit/ClipStack/main/windows/install.ps1 | iex"
 ```
 
 <p align="center">
@@ -233,7 +233,7 @@ videos alike.
 
 ### Install
 
-On the iPhone or iPad, tap [**ClipStack.shortcut**](https://github.com/Punnawit9285/ClipStack/releases/latest/download/ClipStack.shortcut),
+On the iPhone or iPad, tap [**ClipStack.shortcut**](https://github.com/KAOPUNnawit/ClipStack/releases/latest/download/ClipStack.shortcut),
 open the download and tap **Add Shortcut**. If your Shortcuts sync through
 iCloud, it then appears on your other devices too.
 
@@ -263,7 +263,7 @@ shows them (newest first).
   access, which is handy on iPad.
 
 For a Back Tap or widget that skips the menu, add the single-purpose shortcuts
-from [ClipStack-iOS-Shortcuts.zip](https://github.com/Punnawit9285/ClipStack/releases/latest/download/ClipStack-iOS-Shortcuts.zip):
+from [ClipStack-iOS-Shortcuts.zip](https://github.com/KAOPUNnawit/ClipStack/releases/latest/download/ClipStack-iOS-Shortcuts.zip):
 `ClipStack iOS - Save` (which also takes the share sheet), `- Paste Multiple`,
 `- Queue Multiple`, `- Paste Next` and `- Clear`. They share ClipStack's history.
 
@@ -298,7 +298,7 @@ signed in to iCloud; `shortcuts sign` needs both.
 
 ## Windows
 
-Download [**ClipStack.exe**](https://github.com/Punnawit9285/ClipStack/releases/latest/download/ClipStack.exe) and double-click it (or use
+Download [**ClipStack.exe**](https://github.com/KAOPUNnawit/ClipStack/releases/latest/download/ClipStack.exe) and double-click it (or use
 the [one-line install](#download)). It copies itself to
 `%LOCALAPPDATA%\Programs\ClipStack`, starts with Windows, adds itself to the
 Start menu and shows its icon in the notification area; Windows 11 may tuck that

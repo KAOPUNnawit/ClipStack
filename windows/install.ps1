@@ -2,7 +2,7 @@
     Installs ClipStack for Windows with nothing to click through. Paste this
     into PowerShell, or into the Run box (Win+R) with "powershell -c" in front:
 
-        irm https://raw.githubusercontent.com/Punnawit9285/ClipStack/main/windows/install.ps1 | iex
+        irm https://raw.githubusercontent.com/KAOPUNnawit/ClipStack/main/windows/install.ps1 | iex
 
     It downloads ClipStack.exe from the latest release and runs it, and the exe
     installs itself just as when you double-click a download: per user, no
@@ -16,7 +16,7 @@
     [Net.ServicePointManager]::SecurityProtocol =
         [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
 
-    $url = 'https://github.com/Punnawit9285/ClipStack/releases/latest/download/ClipStack.exe'
+    $url = 'https://github.com/KAOPUNnawit/ClipStack/releases/latest/download/ClipStack.exe'
     $setup = Join-Path $env:TEMP 'ClipStack-setup.exe'
     Write-Host 'Downloading ClipStack...'
     Invoke-WebRequest -UseBasicParsing -Uri $url -OutFile $setup

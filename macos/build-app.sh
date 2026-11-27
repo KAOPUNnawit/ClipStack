@@ -30,7 +30,7 @@ cat > "$APP/Contents/Info.plist" <<PLIST
 <dict>
 	<key>CFBundleName</key><string>ClipStack</string>
 	<key>CFBundleDisplayName</key><string>ClipStack</string>
-	<key>CFBundleIdentifier</key><string>io.github.punnawit9285.ClipStack</string>
+	<key>CFBundleIdentifier</key><string>io.github.kaopunnawit.ClipStack</string>
 	<key>CFBundleExecutable</key><string>ClipStack</string>
 	<key>CFBundleIconFile</key><string>AppIcon</string>
 	<key>CFBundlePackageType</key><string>APPL</string>
